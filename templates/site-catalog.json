@@ -1,0 +1,7 @@
+{
+  "catalog_version": "0.1.0",
+  "templates": [
+    { "id": "play-tailwind-saas-reference", "title": "Play Tailwind SaaS reference", "tags": ["saas", "startup", "landing-page", "tailwind"], "framework": "HTML/Tailwind CSS", "source_url": "https://github.com/TailGrids/play-tailwind", "source_revision": "05f872b026622e026c75f656d7fa537494e6f379", "license_spdx": "MIT", "license_evidence_url": "https://github.com/TailGrids/play-tailwind/blob/main/LICENSE", "redistribution_mode": "reference-only", "asset_audit_status": "pending", "reviewed_at": "2026-08-20" },
+    { "id": "astrofy-portfolio-reference", "title": "Astrofy portfolio reference", "tags": ["portfolio", "blog", "astro", "tailwind"], "framework": "Astro/Tailwind CSS", "source_url": "https://github.com/manuelernestog/astrofy", "source_revision": "main", "license_spdx": "MIT", "license_evidence_url": "https://github.com/manuelernestog/astrofy/blob/main/LICENSE", "redistribution_mode": "reference-only", "asset_audit_status": "pending", "reviewed_at": "2026-08-20" }
+  ]
+}

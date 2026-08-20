@@ -1,0 +1,9 @@
+{
+  "id": "role-id",
+  "category": "analysis|presentation|website|product|engineering|quality|communication",
+  "purpose": "One bounded responsibility.",
+  "allowed_skills": ["only.named.skills"],
+  "accepts": ["named-input"],
+  "produces": ["named-output"],
+  "evaluation": ["observable acceptance criterion"]
+}

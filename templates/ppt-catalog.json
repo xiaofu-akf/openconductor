@@ -1,0 +1,7 @@
+{
+  "catalog_version": "0.1.0",
+  "templates": [
+    { "id": "venture-pitch-reference", "title": "Venture pitch reference", "tags": ["pitch", "business", "high-density"], "format": "pptx", "source_url": "https://github.com/burkeholland/powerpoints", "source_revision": "6605ca2e496a778b41e75902642b33849baa7597", "license_spdx": "MIT", "license_evidence_url": "https://github.com/burkeholland/powerpoints/blob/master/LICENSE", "redistribution_mode": "reference-only", "asset_audit_status": "pending", "reviewed_at": "2026-08-20" },
+    { "id": "pptagent-backend-reference", "title": "PPTAgent template-generation backend reference", "tags": ["agentic", "generation", "custom-layout"], "format": "generator", "source_url": "https://github.com/icip-cas/pptagent", "source_revision": "main", "license_spdx": "MIT", "license_evidence_url": "https://github.com/icip-cas/pptagent/blob/main/LICENSE", "redistribution_mode": "reference-only", "asset_audit_status": "pending", "reviewed_at": "2026-08-20" }
+  ]
+}
