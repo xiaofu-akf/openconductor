@@ -1,0 +1,6 @@
+{
+  "lead_provider_id": "lead",
+  "max_delegations": 4,
+  "providers": [{ "id": "lead", "base_url": "https://provider.example/v1", "model": "model-id", "api_key_env": "OPENCONDUCTOR_LEAD_KEY" }],
+  "agents": [{ "id": "researcher", "name": "Researcher", "provider_id": "lead", "instructions": "Return source-aware research notes.", "allowed_skills": [] }]
+}

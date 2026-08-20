@@ -1,0 +1,12 @@
+{
+  "lead_provider_id": "lead",
+  "max_delegations": 4,
+  "providers": [
+    { "id": "lead", "base_url": "https://your-provider.example/v1", "model": "your-lead-model", "api_key_env": "OPENCONDUCTOR_LEAD_KEY" },
+    { "id": "research", "base_url": "https://your-provider.example/v1", "model": "your-research-model", "api_key_env": "OPENCONDUCTOR_RESEARCH_KEY" }
+  ],
+  "agents": [
+    { "id": "slide-strategist", "name": "Slide Strategist", "provider_id": "research", "instructions": "Create concise investor-deck narratives with explicit assumptions.", "allowed_skills": ["slides.select-template", "slides.compose"] },
+    { "id": "delivery-reviewer", "name": "Delivery Reviewer", "provider_id": "lead", "instructions": "Review structure, constraints, and provenance before delivery.", "allowed_skills": ["artifacts.review"] }
+  ]
+}
